@@ -1,8 +1,8 @@
 # NYC TaxiPulse 🚕
 **Big Data Analytics and Short-Term Taxi Demand Prediction Using NYC TLC Trip Records**
 
-Final-year Big Data Analytics mini project — BE Computer Engineering, SFIT (Mumbai University).
-Group: Salil Mahale (53), Winner Marvi (56), Sufiyan Mithawala (60).
+Final-year Big Data Analytics project
+Project by: Salil Mahale 
 
 ## What it does
 1. Ingests **5 months of official NYC Yellow Taxi trip records (Jan–May 2026, 18,999,282 trips, 325 MB Parquet)**.
